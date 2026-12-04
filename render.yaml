@@ -1,0 +1,16 @@
+# Exported from Render on 2026-12-04T05:46:08Z
+version: "1"
+projects:
+- name: mc-server-test
+  environments:
+  - name: Production
+    services:
+    - type: web
+      name: eag-relay1
+      runtime: node
+      repo: https://github.com/Reddisred/EaglerRelayJS
+      plan: free
+      region: oregon
+      buildCommand: npm install && npm run build
+      startCommand: node dist/index.js --port $PORT
+      autoDeployTrigger: commit
