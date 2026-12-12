@@ -6,7 +6,7 @@ projects:
   - name: Production
     services:
     - type: web
-      name: eag-relay1
+      name: eag-relay2
       runtime: node
       repo: https://github.com/Reddisred/EaglerRelayJS
       plan: free
